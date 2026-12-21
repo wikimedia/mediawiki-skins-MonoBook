@@ -6,6 +6,8 @@
 		]
 	},
 	"monobook-desc": "2004 توں کلاسک MediaWiki سکن، ورقا پس منظر اچ کتاب دی کالی تے چٹی تصویر دے ناں تے",
+	"monobook.css": "/* اتھاں آلی ساری CSS MonoBook سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
+	"monobook.js": "/* اتھاں آلی ساری جاوا اسکرپٹ MonoBook سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
 	"monobook-jumptotop": "اُتے واپس ونڄو",
 	"monobook-jumptopersonal": "ورتݨ آلا ٹولز",
 	"monobook-jumptonavigation": "نیویگیشن تے ونڄو",
