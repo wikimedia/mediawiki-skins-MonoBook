@@ -1,10 +1,22 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"monobook-desc": "2004 توں کلاسک MediaWiki سکن، ورقا پس منظر اچ کتاب دی کالی تے چٹی تصویر دے ناں تے",
+	"monobook.css": "/* اتھاں آلی ساری CSS MonoBook سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
+	"monobook.js": "/* اتھاں آلی ساری جاوا اسکرپٹ MonoBook سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
+	"monobook-jumptotop": "اُتے واپس ونڄو",
+	"monobook-jumptopersonal": "ورتݨ آلا ٹولز",
+	"monobook-jumptonavigation": "نیویگیشن تے ونڄو",
+	"monobook-jumptosearch": "تلاش تے ونڄو",
 	"monobook-more-actions": "ٻئے",
+	"cactions-mobile": "صفحہ کارروائیاں",
+	"monobook-cactions-label": "صفحہ کارروائیاں",
+	"monobook-notifications-link": "اطلاعات ($1)",
+	"monobook-notifications-link-none": "اطلاعات",
 	"monobook-view-history": "تاریخچہ",
 	"monobook-action-undelete": "مٹاوݨ واپس {{PLURAL:$1|ہک تبدیلی|$1 تبدیلیاں}}"
 }
